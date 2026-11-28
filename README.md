@@ -176,27 +176,27 @@ Sunday                         392 Commits            ████░░░░�
 🕑︎ Timezone: Asia/Kolkata
 
 💬 Languages:
-Python                         1 Hr 41 Mins           ███████░░░░░░░░░░░░░░░░░░   29.53 %
-Typescript                     1 Hr 12 Mins           █████░░░░░░░░░░░░░░░░░░░░   21.25 %
-Other                          55 Mins                ████░░░░░░░░░░░░░░░░░░░░░   16.10 %
-Markdown                       36 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   10.62 %
-Html                           34 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   10.17 %
+Python                         1 Hr 9 Mins            ████████░░░░░░░░░░░░░░░░░   31.25 %
+Markdown                       36 Mins                ████░░░░░░░░░░░░░░░░░░░░░   16.34 %
+Html                           34 Mins                ████░░░░░░░░░░░░░░░░░░░░░   15.64 %
+Yaml                           27 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   12.21 %
+Typescript                     23 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   10.75 %
 
 🔥 Editors:
-Antigravity Ide                2 Hrs 41 Mins          ████████████░░░░░░░░░░░░░   47.13 %
-Antigravity Desktop            2 Hrs 31 Mins          ███████████░░░░░░░░░░░░░░   44.07 %
-Opencode                       22 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.51 %
-Antigravity                    7 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 %
+Antigravity Ide                2 Hrs 17 Mins          ███████████████░░░░░░░░░░   61.74 %
+Antigravity Desktop            55 Mins                ██████░░░░░░░░░░░░░░░░░░░   24.73 %
+Opencode                       22 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   10.02 %
+Antigravity                    7 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 %
 
 🐱‍💻 Projects:
-Nimswallah                     1 Hr 45 Mins           ████████░░░░░░░░░░░░░░░░░   30.72 %
-Udrah Idustries Work           1 Hr 14 Mins           █████░░░░░░░░░░░░░░░░░░░░   21.74 %
-Abhivyakti-Reimagine           1 Hr 13 Mins           █████░░░░░░░░░░░░░░░░░░░░   21.30 %
-Data-Randamizer                33 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   09.66 %
-Isms-Nasss                     32 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   09.37 %
+Nimswallah                     1 Hr 45 Mins           ████████████░░░░░░░░░░░░░   47.25 %
+Udrah Idustries Work           1 Hr 14 Mins           ████████░░░░░░░░░░░░░░░░░   33.44 %
+Isms-Nasss                     32 Mins                ████░░░░░░░░░░░░░░░░░░░░░   14.41 %
+Teachers-Portal                10 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 %
+I8O8I                          0 Secs                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 %
 
 💻 Operating System:
-Windows                        5 Hrs 42 Mins          █████████████████████████   100.00 %
+Windows                        3 Hrs 42 Mins          █████████████████████████   100.00 %
 ```
 
 *I Mostly Code In Python** 
@@ -216,7 +216,7 @@ Dart                           1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 28/11/2026 18:34:00 UTC
+ Last Updated On 28/11/2026 18:40:50 UTC
 <!--END_SECTION:waka-->
 ---
 
