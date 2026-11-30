@@ -133,7 +133,7 @@ My Work Primarily Focuses On :
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time%20%28Team%29-1%2C081%20hrs%2015%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time%20%28Team%29-1%2C081%20hrs%2033%20mins-blue)
 
 ![Lines Of Code](https://img.shields.io/badge/From%20Hello%20World%20I%20Have%20Written-1.7%20Million%20Lines%20Of%20Code-blue)
 
@@ -153,15 +153,15 @@ My Work Primarily Focuses On :
 
 ```text
 🌞 Morning                      177 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 %
-🌆 Daytime                      887 Commits            ████████░░░░░░░░░░░░░░░░░   33.76 %
-🌃 Evening                      996 Commits            █████████░░░░░░░░░░░░░░░░   37.91 %
-🌙 Night                        567 Commits            █████░░░░░░░░░░░░░░░░░░░░   21.58 %
+🌆 Daytime                      887 Commits            ████████░░░░░░░░░░░░░░░░░   33.75 %
+🌃 Evening                      996 Commits            █████████░░░░░░░░░░░░░░░░   37.90 %
+🌙 Night                        568 Commits            █████░░░░░░░░░░░░░░░░░░░░   21.61 %
 ```
 📅 **I Am Most Productive On Tuesday** 
 
 ```text
-Monday                         452 Commits            ████░░░░░░░░░░░░░░░░░░░░░   17.21 %
-Tuesday                        623 Commits            ██████░░░░░░░░░░░░░░░░░░░   23.72 %
+Monday                         452 Commits            ████░░░░░░░░░░░░░░░░░░░░░   17.20 %
+Tuesday                        624 Commits            ██████░░░░░░░░░░░░░░░░░░░   23.74 %
 Wednesday                      254 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 %
 Thursday                       293 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   11.15 %
 Friday                         300 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   11.42 %
@@ -176,27 +176,27 @@ Sunday                         392 Commits            ████░░░░�
 🕑︎ Timezone: Asia/Kolkata
 
 💬 Languages:
-Python                         1 Hr 9 Mins            ████████░░░░░░░░░░░░░░░░░   31.25 %
-Markdown                       36 Mins                ████░░░░░░░░░░░░░░░░░░░░░   16.34 %
-Html                           34 Mins                ████░░░░░░░░░░░░░░░░░░░░░   15.64 %
-Yaml                           27 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   12.21 %
-Typescript                     23 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   10.75 %
+Python                         1 Hr 6 Mins            ██████████░░░░░░░░░░░░░░░   38.09 %
+Html                           34 Mins                █████░░░░░░░░░░░░░░░░░░░░   19.83 %
+Typescript                     32 Mins                █████░░░░░░░░░░░░░░░░░░░░   18.39 %
+Markdown                       24 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   13.69 %
+Other                          11 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 %
 
 🔥 Editors:
-Antigravity Ide                2 Hrs 17 Mins          ███████████████░░░░░░░░░░   61.74 %
-Antigravity Desktop            55 Mins                ██████░░░░░░░░░░░░░░░░░░░   24.73 %
-Opencode                       22 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   10.02 %
-Antigravity                    7 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 %
+Antigravity Ide                1 Hr 38 Mins           ██████████████░░░░░░░░░░░   56.21 %
+Antigravity Desktop            46 Mins                ███████░░░░░░░░░░░░░░░░░░   26.64 %
+Opencode                       22 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   12.70 %
+Antigravity                    7 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 %
 
 🐱‍💻 Projects:
-Nimswallah                     1 Hr 45 Mins           ████████████░░░░░░░░░░░░░   47.25 %
-Udrah Idustries Work           1 Hr 14 Mins           ████████░░░░░░░░░░░░░░░░░   33.44 %
-Isms-Nasss                     32 Mins                ████░░░░░░░░░░░░░░░░░░░░░   14.41 %
-Teachers-Portal                10 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 %
-I8O8I                          0 Secs                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 %
+Nimswallah                     1 Hr 45 Mins           ███████████████░░░░░░░░░░   59.90 %
+Isms-Nasss                     44 Mins                ██████░░░░░░░░░░░░░░░░░░░   25.12 %
+Udrah Idustries Work           15 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.76 %
+Teachers-Portal                10 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   05.96 %
+I8O8I                          0 Secs                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 %
 
 💻 Operating System:
-Windows                        3 Hrs 42 Mins          █████████████████████████   100.00 %
+Windows                        2 Hrs 55 Mins          █████████████████████████   100.00 %
 ```
 
 *I Mostly Code In Python** 
@@ -216,7 +216,7 @@ Dart                           1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 30/11/2026 18:32:11 UTC
+ Last Updated On 30/11/2026 18:42:28 UTC
 <!--END_SECTION:waka-->
 ---
 
