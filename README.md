@@ -141,7 +141,7 @@ My Work Primarily Focuses On :
 
 > 📦 Used In GitHub's Storage : 351.6 kB 
  > 
-> 🏆 Contributions Made In The Year : 2,689 In 2026 
+> 🏆 Contributions Made In The Year : 2,699 In 2026 
  > 
 > 🚫 i8o8i Solutions Is Not Open to Hire 
  > 
@@ -176,27 +176,27 @@ Sunday                         392 Commits            ████░░░░�
 🕑︎ Timezone: Asia/Kolkata
 
 💬 Languages:
-Python                         1 Hr 6 Mins            ██████████░░░░░░░░░░░░░░░   38.09 %
-Html                           34 Mins                █████░░░░░░░░░░░░░░░░░░░░   19.83 %
-Typescript                     32 Mins                █████░░░░░░░░░░░░░░░░░░░░   18.39 %
-Markdown                       24 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   13.69 %
-Other                          11 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 %
+Python                         3 Hrs 2 Mins           ████████████░░░░░░░░░░░░░   48.09 %
+Typescript                     1 Hr 34 Mins           ██████░░░░░░░░░░░░░░░░░░░   24.94 %
+Html                           31 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 %
+Yaml                           25 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 %
+Markdown                       24 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 %
 
 🔥 Editors:
-Antigravity Ide                1 Hr 38 Mins           ██████████████░░░░░░░░░░░   56.21 %
-Antigravity Desktop            46 Mins                ███████░░░░░░░░░░░░░░░░░░   26.64 %
-Opencode                       22 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   12.70 %
-Antigravity                    7 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 %
+Antigravity Ide                3 Hrs 45 Mins          ███████████████░░░░░░░░░░   59.38 %
+Antigravity Desktop            2 Hrs 4 Mins           ████████░░░░░░░░░░░░░░░░░   32.68 %
+Opencode                       22 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 %
+Antigravity                    7 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 %
 
 🐱‍💻 Projects:
-Nimswallah                     1 Hr 45 Mins           ███████████████░░░░░░░░░░   59.90 %
-Isms-Nasss                     44 Mins                ██████░░░░░░░░░░░░░░░░░░░   25.12 %
-Udrah Idustries Work           15 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.76 %
-Teachers-Portal                10 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   05.96 %
-I8O8I                          0 Secs                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 %
+Isms-Nasss                     3 Hrs 18 Mins          █████████████░░░░░░░░░░░░   52.25 %
+Nimswallah                     1 Hr 45 Mins           ███████░░░░░░░░░░░░░░░░░░   27.71 %
+Teachers-Portal                45 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   12.09 %
+Doc-Portal                     16 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 %
+Ocr-Nasss                      11 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 %
 
 💻 Operating System:
-Windows                        2 Hrs 55 Mins          █████████████████████████   100.00 %
+Windows                        6 Hrs 19 Mins          █████████████████████████   100.00 %
 ```
 
 *I Mostly Code In Python** 
@@ -216,7 +216,7 @@ Dart                           1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 01/12/2026 18:20:03 UTC
+ Last Updated On 01/12/2026 18:52:54 UTC
 <!--END_SECTION:waka-->
 ---
 
