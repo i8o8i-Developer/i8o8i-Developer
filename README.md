@@ -176,27 +176,25 @@ Sunday                         392 Commits            ████░░░░�
 🕑︎ Timezone: Asia/Kolkata
 
 💬 Languages:
-Python                         3 Hrs 2 Mins           ████████████░░░░░░░░░░░░░   48.09 %
-Typescript                     1 Hr 34 Mins           ██████░░░░░░░░░░░░░░░░░░░   24.94 %
-Html                           31 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 %
-Yaml                           25 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 %
-Markdown                       24 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 %
+Python                         2 Hrs 7 Mins           ██████████████░░░░░░░░░░░   55.19 %
+Typescript                     1 Hr 12 Mins           ████████░░░░░░░░░░░░░░░░░   31.44 %
+Yaml                           22 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   09.54 %
+Other                          8 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 %
+Css                            0 Secs                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 %
 
 🔥 Editors:
-Antigravity Ide                3 Hrs 45 Mins          ███████████████░░░░░░░░░░   59.38 %
-Antigravity Desktop            2 Hrs 4 Mins           ████████░░░░░░░░░░░░░░░░░   32.68 %
-Opencode                       22 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 %
-Antigravity                    7 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 %
+Antigravity Ide                2 Hrs 32 Mins          ████████████████░░░░░░░░░   65.99 %
+Antigravity Desktop            1 Hr 18 Mins           █████████░░░░░░░░░░░░░░░░   34.01 %
 
 🐱‍💻 Projects:
-Isms-Nasss                     3 Hrs 18 Mins          █████████████░░░░░░░░░░░░   52.25 %
-Nimswallah                     1 Hr 45 Mins           ███████░░░░░░░░░░░░░░░░░░   27.71 %
-Teachers-Portal                45 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   12.09 %
-Doc-Portal                     16 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 %
-Ocr-Nasss                      11 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 %
+Isms-Nasss                     2 Hrs 46 Mins          ██████████████████░░░░░░░   71.85 %
+Teachers-Portal                35 Mins                ████░░░░░░░░░░░░░░░░░░░░░   15.30 %
+Doc-Portal                     16 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   07.29 %
+Ocr-Nasss                      11 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 %
+Staff-Portal                   1 Min                  ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 %
 
 💻 Operating System:
-Windows                        6 Hrs 19 Mins          █████████████████████████   100.00 %
+Windows                        3 Hrs 51 Mins          █████████████████████████   100.00 %
 ```
 
 *I Mostly Code In Python** 
@@ -216,7 +214,7 @@ Dart                           1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 03/12/2026 18:39:08 UTC
+ Last Updated On 03/12/2026 18:51:57 UTC
 <!--END_SECTION:waka-->
 ---
 
