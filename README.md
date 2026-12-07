@@ -141,7 +141,7 @@ My Work Primarily Focuses On :
 
 > 📦 Used In GitHub's Storage : 351.9 kB 
  > 
-> 🏆 Contributions Made In The Year : 2,723 In 2026 
+> 🏆 Contributions Made In The Year : 2,724 In 2026 
  > 
 > 🚫 i8o8i Solutions Is Not Open to Hire 
  > 
@@ -149,54 +149,6 @@ My Work Primarily Focuses On :
  > 
 > 🔑 Private Repositories : 8 
  > 
-**I Am An Night Owls** 
-
-```text
-🌞 Morning                      177 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 %
-🌆 Daytime                      887 Commits            ████████░░░░░░░░░░░░░░░░░   33.28 %
-🌃 Evening                      1016 Commits           ██████████░░░░░░░░░░░░░░░   38.12 %
-🌙 Night                        585 Commits            █████░░░░░░░░░░░░░░░░░░░░   21.95 %
-```
-📅 **I Am Most Productive On Tuesday** 
-
-```text
-Monday                         452 Commits            ████░░░░░░░░░░░░░░░░░░░░░   16.96 %
-Tuesday                        645 Commits            ██████░░░░░░░░░░░░░░░░░░░   24.20 %
-Wednesday                      254 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 %
-Thursday                       293 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   10.99 %
-Friday                         308 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   11.56 %
-Saturday                       321 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.05 %
-Sunday                         392 Commits            ████░░░░░░░░░░░░░░░░░░░░░   14.71 %
-```
-
-
-📊 **This Week I Spent Time On** 
-
-```text
-🕑︎ Timezone: Asia/Kolkata
-
-💬 Languages:
-Python                         2 Hrs 50 Mins          █████████████░░░░░░░░░░░░   51.88 %
-Typescript                     1 Hr 19 Mins           ██████░░░░░░░░░░░░░░░░░░░   24.12 %
-Other                          24 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 %
-Yaml                           22 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 %
-Git                            17 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 %
-
-🔥 Editors:
-Antigravity Ide                4 Hrs 6 Mins           ███████████████████░░░░░░   75.00 %
-Antigravity Desktop            1 Hr 22 Mins           ██████░░░░░░░░░░░░░░░░░░░   25.00 %
-
-🐱‍💻 Projects:
-Isms-Nasss                     4 Hrs 10 Mins          ███████████████████░░░░░░   76.49 %
-Teachers-Portal                35 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   10.80 %
-Ocr-Nasss                      23 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 %
-Doc-Portal                     16 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   05.15 %
-Staff-Portal                   1 Min                  ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 %
-
-💻 Operating System:
-Windows                        5 Hrs 28 Mins          █████████████████████████   100.00 %
-```
-
 *I Mostly Code In Python** 
 
 ```text
@@ -214,7 +166,7 @@ Dart                           1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 07/12/2026 18:34:11 UTC
+ Last Updated On 07/12/2026 18:42:32 UTC
 <!--END_SECTION:waka-->
 ---
 
