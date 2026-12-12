@@ -176,25 +176,25 @@ Sunday                         392 Commits            ████░░░░�
 🕑︎ Timezone: Asia/Kolkata
 
 💬 Languages:
-C                              2 Hrs 58 Mins          ██████░░░░░░░░░░░░░░░░░░░   23.06 %
-Python                         2 Hrs 36 Mins          █████░░░░░░░░░░░░░░░░░░░░   20.24 %
-Other                          1 Hr 53 Mins           ████░░░░░░░░░░░░░░░░░░░░░   14.69 %
-Typescript                     1 Hr 42 Mins           ███░░░░░░░░░░░░░░░░░░░░░░   13.28 %
-Markdown                       1 Hr 16 Mins           ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 %
+C                              3 Hrs 5 Mins           ██████░░░░░░░░░░░░░░░░░░░   24.00 %
+Other                          2 Hrs 21 Mins          █████░░░░░░░░░░░░░░░░░░░░   18.41 %
+Python                         2 Hrs 3 Mins           ████░░░░░░░░░░░░░░░░░░░░░   15.96 %
+Typescript                     1 Hr 42 Mins           ███░░░░░░░░░░░░░░░░░░░░░░   13.31 %
+Markdown                       1 Hr 16 Mins           ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 %
 
 🔥 Editors:
-Antigravity Ide                8 Hrs 29 Mins          ████████████████░░░░░░░░░   65.91 %
-Antigravity Desktop            4 Hrs 23 Mins          █████████░░░░░░░░░░░░░░░░   34.09 %
+Antigravity Ide                8 Hrs 14 Mins          ████████████████░░░░░░░░░   64.20 %
+Antigravity Desktop            4 Hrs 35 Mins          █████████░░░░░░░░░░░░░░░░   35.80 %
 
 🐱‍💻 Projects:
-Dos                            3 Hrs 49 Mins          ███████░░░░░░░░░░░░░░░░░░   29.67 %
-S-108                          3 Hrs 23 Mins          ███████░░░░░░░░░░░░░░░░░░   26.36 %
-Nimswallah                     2 Hrs 33 Mins          █████░░░░░░░░░░░░░░░░░░░░   19.82 %
-Project_Dos_V1                 2 Hrs 13 Mins          ████░░░░░░░░░░░░░░░░░░░░░   17.26 %
-Isms-Nasss                     47 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.19 %
+Dos                            3 Hrs 56 Mins          ████████░░░░░░░░░░░░░░░░░   30.63 %
+S-108                          3 Hrs 23 Mins          ███████░░░░░░░░░░░░░░░░░░   26.41 %
+Project_Dos_V1                 2 Hrs 41 Mins          █████░░░░░░░░░░░░░░░░░░░░   20.95 %
+Nimswallah                     2 Hrs 33 Mins          █████░░░░░░░░░░░░░░░░░░░░   19.86 %
+Unknown Project                14 Mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 %
 
 💻 Operating System:
-Windows                        12 Hrs 52 Mins         █████████████████████████   100.00 %
+Windows                        12 Hrs 50 Mins         █████████████████████████   100.00 %
 ```
 
 *I Mostly Code In Python** 
@@ -214,7 +214,7 @@ Jupyter Notebook               1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 12/12/2026 18:52:07 UTC
+ Last Updated On 12/12/2026 18:59:05 UTC
 <!--END_SECTION:waka-->
 ---
 
