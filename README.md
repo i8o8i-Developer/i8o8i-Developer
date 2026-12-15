@@ -133,40 +133,40 @@ My Work Primarily Focuses On :
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time%20%28Team%29-1%2C099%20hrs%2023%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time%20%28Team%29-1%2C099%20hrs%2040%20mins-blue)
 
-![Lines Of Code](https://img.shields.io/badge/From%20Hello%20World%20I%20Have%20Written-1.8%20Million%20Lines%20Of%20Code-blue)
+![Lines Of Code](https://img.shields.io/badge/From%20Hello%20World%20I%20Have%20Written-1.7%20Million%20Lines%20Of%20Code-blue)
 
 **🐱 i8o8i-Developer GitHub Data** 
 
-> 📦 Used In GitHub's Storage : 351.4 kB 
+> 📦 Used In GitHub's Storage : 297.6 kB 
  > 
 > 🏆 Contributions Made In The Year : 2,763 In 2026 
  > 
 > 🚫 i8o8i Solutions Is Not Open to Hire 
  > 
-> 📜 Public Repositories : 32 
+> 📜 Public Repositories : 31 
  > 
 > 🔑 Private Repositories : 8 
  > 
 **I Am An Night Owls** 
 
 ```text
-🌞 Morning                      177 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 %
-🌆 Daytime                      887 Commits            ████████░░░░░░░░░░░░░░░░░   32.82 %
-🌃 Evening                      1032 Commits           ██████████░░░░░░░░░░░░░░░   38.18 %
-🌙 Night                        607 Commits            ██████░░░░░░░░░░░░░░░░░░░   22.46 %
+🌞 Morning                      163 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 %
+🌆 Daytime                      866 Commits            ████████░░░░░░░░░░░░░░░░░   32.80 %
+🌃 Evening                      1004 Commits           ██████████░░░░░░░░░░░░░░░   38.03 %
+🌙 Night                        607 Commits            ██████░░░░░░░░░░░░░░░░░░░   22.99 %
 ```
 📅 **I Am Most Productive On Tuesday** 
 
 ```text
-Monday                         452 Commits            ████░░░░░░░░░░░░░░░░░░░░░   16.72 %
-Tuesday                        651 Commits            ██████░░░░░░░░░░░░░░░░░░░   24.08 %
-Wednesday                      259 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 %
-Thursday                       293 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   10.84 %
-Friday                         332 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.28 %
-Saturday                       324 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   11.99 %
-Sunday                         392 Commits            ████░░░░░░░░░░░░░░░░░░░░░   14.50 %
+Monday                         424 Commits            ████░░░░░░░░░░░░░░░░░░░░░   16.06 %
+Tuesday                        633 Commits            ██████░░░░░░░░░░░░░░░░░░░   23.98 %
+Wednesday                      242 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 %
+Thursday                       293 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   11.10 %
+Friday                         332 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.58 %
+Saturday                       324 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.27 %
+Sunday                         392 Commits            ████░░░░░░░░░░░░░░░░░░░░░   14.85 %
 ```
 
 
@@ -200,11 +200,11 @@ Windows                        11 Hrs 25 Mins         ████████�
 *I Mostly Code In Python** 
 
 ```text
-Python                         20 Repos               ██████████░░░░░░░░░░░░░░░   38.46 %
-Typescript                     18 Repos               █████████░░░░░░░░░░░░░░░░   34.62 %
-Html                           7 Repos                ███░░░░░░░░░░░░░░░░░░░░░░   13.46 %
-C                              1 Repo                 ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 %
-Jupyter Notebook               1 Repo                 ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 %
+Python                         20 Repos               ██████████░░░░░░░░░░░░░░░   39.22 %
+Typescript                     17 Repos               ████████░░░░░░░░░░░░░░░░░   33.33 %
+Html                           7 Repos                ███░░░░░░░░░░░░░░░░░░░░░░   13.73 %
+C                              1 Repo                 ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 %
+Jupyter Notebook               1 Repo                 ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 %
 ```
 
 
@@ -214,7 +214,7 @@ Jupyter Notebook               1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 15/12/2026 15:12:42 UTC
+ Last Updated On 15/12/2026 15:23:31 UTC
 <!--END_SECTION:waka-->
 ---
 
