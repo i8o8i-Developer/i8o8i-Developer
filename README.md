@@ -133,7 +133,7 @@ My Work Primarily Focuses On :
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time%20%28Team%29-1%2C102%20hrs%2051%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time%20%28Team%29-1%2C103%20hrs%202%20mins-blue)
 
 ![Lines Of Code](https://img.shields.io/badge/From%20Hello%20World%20I%20Have%20Written-1.7%20Million%20Lines%20Of%20Code-blue)
 
@@ -176,24 +176,23 @@ Sunday                         392 Commits            ████░░░░�
 🕑︎ Timezone: Asia/Kolkata
 
 💬 Languages:
-Python                         1 Hr 14 Mins           ███████░░░░░░░░░░░░░░░░░░   28.98 %
-Other                          1 Hr 8 Mins            ███████░░░░░░░░░░░░░░░░░░   26.51 %
-Git                            42 Mins                ████░░░░░░░░░░░░░░░░░░░░░   16.27 %
-Html                           38 Mins                ████░░░░░░░░░░░░░░░░░░░░░   14.86 %
-Powershell                     12 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 %
+Python                         1 Hr 14 Mins           █████████░░░░░░░░░░░░░░░░   35.51 %
+Git                            42 Mins                █████░░░░░░░░░░░░░░░░░░░░   19.93 %
+Other                          41 Mins                █████░░░░░░░░░░░░░░░░░░░░   19.63 %
+Html                           24 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   11.66 %
+Powershell                     12 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 %
 
 🔥 Editors:
-Antigravity Ide                2 Hrs 13 Mins          █████████████░░░░░░░░░░░░   51.51 %
-Antigravity Desktop            2 Hrs 5 Mins           ████████████░░░░░░░░░░░░░   48.49 %
+Antigravity Desktop            1 Hr 50 Mins           █████████████░░░░░░░░░░░░   52.40 %
+Antigravity Ide                1 Hr 40 Mins           ████████████░░░░░░░░░░░░░   47.60 %
 
 🐱‍💻 Projects:
-S-108                          2 Hrs 58 Mins          █████████████████░░░░░░░░   69.26 %
-Unknown Project                44 Mins                ████░░░░░░░░░░░░░░░░░░░░░   17.15 %
-Project_Dos_V1                 28 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   10.91 %
-Dos                            6 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 %
+S-108                          2 Hrs 58 Mins          █████████████████████░░░░   84.98 %
+Unknown Project                30 Mins                ████░░░░░░░░░░░░░░░░░░░░░   14.39 %
+Ope                            1 Min                  ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 %
 
 💻 Operating System:
-Windows                        4 Hrs 18 Mins          █████████████████████████   100.00 %
+Windows                        3 Hrs 30 Mins          █████████████████████████   100.00 %
 ```
 
 *I Mostly Code In Python** 
@@ -213,7 +212,7 @@ Jupyter Notebook               1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 19/12/2026 18:36:40 UTC
+ Last Updated On 19/12/2026 18:43:05 UTC
 <!--END_SECTION:waka-->
 ---
 
