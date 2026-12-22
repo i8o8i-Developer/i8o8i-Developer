@@ -176,24 +176,27 @@ Sunday                         393 Commits            ████░░░░�
 🕑︎ Timezone: Asia/Kolkata
 
 💬 Languages:
-Python                         1 Hr 14 Mins           ██████░░░░░░░░░░░░░░░░░░░   23.97 %
-C#                             1 Hr 6 Mins            █████░░░░░░░░░░░░░░░░░░░░   21.37 %
-Git                            42 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   13.46 %
-Other                          41 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   13.25 %
-Text                           25 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 %
+Other                          1 Hr 33 Mins           █████████░░░░░░░░░░░░░░░░   36.46 %
+C#                             1 Hr 6 Mins            ███████░░░░░░░░░░░░░░░░░░   26.06 %
+Python                         39 Mins                ████░░░░░░░░░░░░░░░░░░░░░   15.51 %
+Text                           25 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   09.94 %
+Microsoft Visual Studio Sol... 24 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   09.55 %
 
 🔥 Editors:
-Antigravity Desktop            2 Hrs 57 Mins          ██████████████░░░░░░░░░░░   57.01 %
-Antigravity Ide                2 Hrs 14 Mins          ███████████░░░░░░░░░░░░░░   42.99 %
+Antigravity Ide                2 Hrs 1 Min            ████████████░░░░░░░░░░░░░   47.62 %
+Antigravity Desktop            1 Hr 37 Mins           ██████████░░░░░░░░░░░░░░░   38.19 %
+Opencode                       34 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   13.39 %
+Codex Vscode                   1 Min                  ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 %
+Antigravity                    0 Secs                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
 
 🐱‍💻 Projects:
-S-108                          2 Hrs 58 Mins          ██████████████░░░░░░░░░░░   57.34 %
-Soundfork                      1 Hr 41 Mins           ████████░░░░░░░░░░░░░░░░░   32.52 %
-Unknown Project                30 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 %
-Ope                            1 Min                  ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 %
+Soundfork                      1 Hr 56 Mins           ███████████░░░░░░░░░░░░░░   45.55 %
+Ope                            54 Mins                █████░░░░░░░░░░░░░░░░░░░░   21.34 %
+S-108                          50 Mins                █████░░░░░░░░░░░░░░░░░░░░   19.72 %
+I8O8I                          34 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   13.39 %
 
 💻 Operating System:
-Windows                        5 Hrs 12 Mins          █████████████████████████   100.00 %
+Windows                        4 Hrs 16 Mins          █████████████████████████   100.00 %
 ```
 
 *I Mostly Code In Python** 
@@ -213,7 +216,7 @@ Jupyter Notebook               1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 22/12/2026 18:35:19 UTC
+ Last Updated On 22/12/2026 18:41:39 UTC
 <!--END_SECTION:waka-->
 ---
 
