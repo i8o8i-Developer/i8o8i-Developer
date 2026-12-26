@@ -176,27 +176,21 @@ Sunday                         393 Commits            ████░░░░�
 🕑︎ Timezone: Asia/Kolkata
 
 💬 Languages:
-C#                             1 Hr 47 Mins           ███████████░░░░░░░░░░░░░░   42.97 %
-Other                          1 Hr 28 Mins           █████████░░░░░░░░░░░░░░░░   35.63 %
-Text                           25 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   10.20 %
-Microsoft Visual Studio Sol... 24 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 %
-Typescript                     3 Mins                 ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 %
+C#                             1 Hr 47 Mins           ██████████████████░░░░░░░   73.72 %
+Text                           25 Mins                ████░░░░░░░░░░░░░░░░░░░░░   17.50 %
+Microsoft Visual Studio Sol... 9 Mins                 ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 %
+Typescript                     3 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 %
 
 🔥 Editors:
-Antigravity Desktop            1 Hr 48 Mins           ███████████░░░░░░░░░░░░░░   43.32 %
-Antigravity Ide                1 Hr 45 Mins           ███████████░░░░░░░░░░░░░░   42.13 %
-Opencode                       34 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   13.74 %
-Codex Vscode                   1 Min                  ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 %
-Antigravity                    0 Secs                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
+Antigravity Desktop            1 Hr 36 Mins           ████████████████░░░░░░░░░   66.00 %
+Antigravity Ide                49 Mins                ████████░░░░░░░░░░░░░░░░░   34.00 %
 
 🐱‍💻 Projects:
-Soundfork                      2 Hrs 37 Mins          ████████████████░░░░░░░░░   62.97 %
-Ope                            54 Mins                █████░░░░░░░░░░░░░░░░░░░░   21.89 %
-I8O8I                          34 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   13.74 %
-Nimswallah                     3 Mins                 ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 %
+Soundfork                      2 Hrs 22 Mins          ████████████████████████░   97.59 %
+Nimswallah                     3 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 %
 
 💻 Operating System:
-Windows                        4 Hrs 9 Mins           █████████████████████████   100.00 %
+Windows                        2 Hrs 25 Mins          █████████████████████████   100.00 %
 ```
 
 *I Mostly Code In Python** 
@@ -216,7 +210,7 @@ Jupyter Notebook               1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 26/12/2026 18:38:29 UTC
+ Last Updated On 26/12/2026 18:44:47 UTC
 <!--END_SECTION:waka-->
 ---
 
