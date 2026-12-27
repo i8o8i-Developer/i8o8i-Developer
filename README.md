@@ -149,6 +149,48 @@ My Work Primarily Focuses On :
  > 
 > 🔑 Private Repositories : 8 
  > 
+**I Am An Night Owls** 
+
+```text
+🌞 Morning                      163 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 %
+🌆 Daytime                      864 Commits            ████████░░░░░░░░░░░░░░░░░   32.67 %
+🌃 Evening                      1008 Commits           ██████████░░░░░░░░░░░░░░░   38.11 %
+🌙 Night                        610 Commits            ██████░░░░░░░░░░░░░░░░░░░   23.06 %
+```
+📅 **I Am Most Productive On Tuesday** 
+
+```text
+Monday                         424 Commits            ████░░░░░░░░░░░░░░░░░░░░░   16.03 %
+Tuesday                        635 Commits            ██████░░░░░░░░░░░░░░░░░░░   24.01 %
+Wednesday                      244 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   09.22 %
+Thursday                       293 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   11.08 %
+Friday                         332 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.55 %
+Saturday                       324 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.25 %
+Sunday                         393 Commits            ████░░░░░░░░░░░░░░░░░░░░░   14.86 %
+```
+
+
+📊 **This Week I Spent Time On** 
+
+```text
+🕑︎ Timezone: Asia/Kolkata
+
+💬 Languages:
+C#                             40 Mins                ███████████████████████░░   92.05 %
+Typescript                     3 Mins                 ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 %
+
+🔥 Editors:
+Antigravity Desktop            28 Mins                ████████████████░░░░░░░░░   64.67 %
+Antigravity Ide                15 Mins                █████████░░░░░░░░░░░░░░░░   35.33 %
+
+🐱‍💻 Projects:
+Soundfork                      40 Mins                ███████████████████████░░   92.05 %
+Nimswallah                     3 Mins                 ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 %
+
+💻 Operating System:
+Windows                        44 Mins                █████████████████████████   100.00 %
+```
+
 *I Mostly Code In Python** 
 
 ```text
@@ -166,7 +208,7 @@ Jupyter Notebook               1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 27/12/2026 18:39:21 UTC
+ Last Updated On 27/12/2026 18:45:37 UTC
 <!--END_SECTION:waka-->
 ---
 
