@@ -194,11 +194,11 @@ Windows                        44 Mins                ████████�
 *I Mostly Code In Python** 
 
 ```text
-Python                         20 Repos               ██████████░░░░░░░░░░░░░░░   38.46 %
-Typescript                     17 Repos               ████████░░░░░░░░░░░░░░░░░   32.69 %
-Html                           7 Repos                ███░░░░░░░░░░░░░░░░░░░░░░   13.46 %
-C                              1 Repo                 ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 %
-Jupyter Notebook               1 Repo                 ░░░░░░░░░░░░░░░░░░░░░░░░░   01.92 %
+Python                         20 Repos               █████████░░░░░░░░░░░░░░░░   37.74 %
+Typescript                     17 Repos               ████████░░░░░░░░░░░░░░░░░   32.08 %
+Html                           8 Repos                ████░░░░░░░░░░░░░░░░░░░░░   15.09 %
+C                              1 Repo                 ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 %
+Jupyter Notebook               1 Repo                 ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 %
 ```
 
 
@@ -208,7 +208,7 @@ Jupyter Notebook               1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 28/12/2026 15:18:35 UTC
+ Last Updated On 28/12/2026 15:26:21 UTC
 <!--END_SECTION:waka-->
 ---
 
