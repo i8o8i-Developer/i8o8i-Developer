@@ -149,55 +149,6 @@ My Work Primarily Focuses On :
  > 
 > 🔑 Private Repositories : 8 
  > 
-**I Am An Night Owls** 
-
-```text
-🌞 Morning                      163 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 %
-🌆 Daytime                      867 Commits            ████████░░░░░░░░░░░░░░░░░   32.62 %
-🌃 Evening                      1018 Commits           ██████████░░░░░░░░░░░░░░░   38.30 %
-🌙 Night                        610 Commits            ██████░░░░░░░░░░░░░░░░░░░   22.95 %
-```
-📅 **I Am Most Productive On Tuesday** 
-
-```text
-Monday                         434 Commits            ████░░░░░░░░░░░░░░░░░░░░░   16.33 %
-Tuesday                        635 Commits            ██████░░░░░░░░░░░░░░░░░░░   23.89 %
-Wednesday                      247 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 %
-Thursday                       293 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   11.02 %
-Friday                         332 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.49 %
-Saturday                       324 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.19 %
-Sunday                         393 Commits            ████░░░░░░░░░░░░░░░░░░░░░   14.79 %
-```
-
-
-📊 **This Week I Spent Time On** 
-
-```text
-🕑︎ Timezone: Asia/Kolkata
-
-💬 Languages:
-Python                         47 Mins                ████████░░░░░░░░░░░░░░░░░   33.62 %
-C#                             40 Mins                ███████░░░░░░░░░░░░░░░░░░   28.83 %
-Javascript                     23 Mins                ████░░░░░░░░░░░░░░░░░░░░░   16.48 %
-Bash                           9 Mins                 ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 %
-Json                           8 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 %
-
-🔥 Editors:
-Antigravity Desktop            1 Hr 3 Mins            ███████████░░░░░░░░░░░░░░   45.35 %
-Antigravity Ide                43 Mins                ████████░░░░░░░░░░░░░░░░░   30.81 %
-Codex Vscode                   33 Mins                ██████░░░░░░░░░░░░░░░░░░░   23.85 %
-
-🐱‍💻 Projects:
-Isms-Nasss                     41 Mins                ███████░░░░░░░░░░░░░░░░░░   29.59 %
-Soundfork                      40 Mins                ███████░░░░░░░░░░░░░░░░░░   28.83 %
-Cre                            37 Mins                ███████░░░░░░░░░░░░░░░░░░   26.82 %
-Prepcorner                     15 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   11.14 %
-Nimswallah                     3 Mins                 █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 %
-
-💻 Operating System:
-Windows                        2 Hrs 20 Mins          █████████████████████████   100.00 %
-```
-
 *I Mostly Code In Python** 
 
 ```text
@@ -215,7 +166,7 @@ Jupyter Notebook               1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 30/12/2026 18:33:42 UTC
+ Last Updated On 30/12/2026 18:40:25 UTC
 <!--END_SECTION:waka-->
 ---
 
