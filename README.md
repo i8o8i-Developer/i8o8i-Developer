@@ -149,6 +149,55 @@ My Work Primarily Focuses On :
  > 
 > 🔑 Private Repositories : 8 
  > 
+**I Am An Night Owls** 
+
+```text
+🌞 Morning                      163 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 %
+🌆 Daytime                      867 Commits            ████████░░░░░░░░░░░░░░░░░   32.62 %
+🌃 Evening                      1018 Commits           ██████████░░░░░░░░░░░░░░░   38.30 %
+🌙 Night                        610 Commits            ██████░░░░░░░░░░░░░░░░░░░   22.95 %
+```
+📅 **I Am Most Productive On Tuesday** 
+
+```text
+Monday                         434 Commits            ████░░░░░░░░░░░░░░░░░░░░░   16.33 %
+Tuesday                        635 Commits            ██████░░░░░░░░░░░░░░░░░░░   23.89 %
+Wednesday                      247 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 %
+Thursday                       293 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   11.02 %
+Friday                         332 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.49 %
+Saturday                       324 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.19 %
+Sunday                         393 Commits            ████░░░░░░░░░░░░░░░░░░░░░   14.79 %
+```
+
+
+📊 **This Week I Spent Time On** 
+
+```text
+🕑︎ Timezone: Asia/Kolkata
+
+💬 Languages:
+Bash                           1 Hr 35 Mins           ████████░░░░░░░░░░░░░░░░░   32.89 %
+Typescript                     57 Mins                █████░░░░░░░░░░░░░░░░░░░░   19.77 %
+Python                         47 Mins                ████░░░░░░░░░░░░░░░░░░░░░   16.28 %
+Css                            26 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 %
+Other                          23 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 %
+
+🔥 Editors:
+Antigravity Desktop            2 Hrs 34 Mins          █████████████░░░░░░░░░░░░   53.14 %
+Antigravity Ide                1 Hr 42 Mins           █████████░░░░░░░░░░░░░░░░   35.31 %
+Codex Vscode                   33 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   11.55 %
+
+🐱‍💻 Projects:
+Nims-Mela2K27Sponsorship       2 Hrs 45 Mins          ██████████████░░░░░░░░░░░   57.10 %
+Isms-Nasss                     41 Mins                ████░░░░░░░░░░░░░░░░░░░░░   14.33 %
+Cre                            37 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   12.99 %
+Unknown Project                25 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.67 %
+Prepcorner                     20 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.91 %
+
+💻 Operating System:
+Windows                        4 Hrs 50 Mins          █████████████████████████   100.00 %
+```
+
 *I Mostly Code In Python** 
 
 ```text
@@ -166,7 +215,7 @@ Jupyter Notebook               1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 30/12/2026 18:40:25 UTC
+ Last Updated On 30/12/2026 18:47:15 UTC
 <!--END_SECTION:waka-->
 ---
 
