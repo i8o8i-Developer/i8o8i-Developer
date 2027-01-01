@@ -133,7 +133,7 @@ My Work Primarily Focuses On :
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time%20%28Team%29-1%2C110%20hrs%204%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time%20%28Team%29-1%2C114%20hrs%209%20mins-blue)
 
 ![Lines Of Code](https://img.shields.io/badge/From%20Hello%20World%20I%20Have%20Written-1.9%20Million%20Lines%20Of%20Code-blue)
 
@@ -152,21 +152,21 @@ My Work Primarily Focuses On :
 **I Am An Night Owls** 
 
 ```text
-🌞 Morning                      163 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 %
-🌆 Daytime                      901 Commits            ████████░░░░░░░░░░░░░░░░░   33.38 %
-🌃 Evening                      1024 Commits           █████████░░░░░░░░░░░░░░░░   37.94 %
-🌙 Night                        611 Commits            ██████░░░░░░░░░░░░░░░░░░░   22.64 %
+🌞 Morning                      163 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 %
+🌆 Daytime                      901 Commits            ████████░░░░░░░░░░░░░░░░░   33.35 %
+🌃 Evening                      1024 Commits           █████████░░░░░░░░░░░░░░░░   37.90 %
+🌙 Night                        614 Commits            ██████░░░░░░░░░░░░░░░░░░░   22.72 %
 ```
 📅 **I Am Most Productive On Tuesday** 
 
 ```text
-Monday                         434 Commits            ████░░░░░░░░░░░░░░░░░░░░░   16.08 %
-Tuesday                        635 Commits            ██████░░░░░░░░░░░░░░░░░░░   23.53 %
-Wednesday                      247 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 %
-Thursday                       293 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   10.86 %
-Friday                         372 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   13.78 %
-Saturday                       325 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.04 %
-Sunday                         393 Commits            ████░░░░░░░░░░░░░░░░░░░░░   14.56 %
+Monday                         434 Commits            ████░░░░░░░░░░░░░░░░░░░░░   16.06 %
+Tuesday                        635 Commits            ██████░░░░░░░░░░░░░░░░░░░   23.50 %
+Wednesday                      247 Commits            ██░░░░░░░░░░░░░░░░░░░░░░░   09.14 %
+Thursday                       293 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   10.84 %
+Friday                         372 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   13.77 %
+Saturday                       328 Commits            ███░░░░░░░░░░░░░░░░░░░░░░   12.14 %
+Sunday                         393 Commits            ████░░░░░░░░░░░░░░░░░░░░░   14.54 %
 ```
 
 
@@ -176,26 +176,26 @@ Sunday                         393 Commits            ████░░░░�
 🕑︎ Timezone: Asia/Kolkata
 
 💬 Languages:
-Bash                           1 Hr 35 Mins           ████████░░░░░░░░░░░░░░░░░   32.89 %
-Typescript                     57 Mins                █████░░░░░░░░░░░░░░░░░░░░   19.77 %
-Python                         47 Mins                ████░░░░░░░░░░░░░░░░░░░░░   16.28 %
-Css                            26 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 %
-Other                          23 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 %
+Python                         2 Hrs 45 Mins          ████████░░░░░░░░░░░░░░░░░   31.06 %
+Typescript                     2 Hrs 4 Mins           ██████░░░░░░░░░░░░░░░░░░░   23.31 %
+Bash                           1 Hr 39 Mins           █████░░░░░░░░░░░░░░░░░░░░   18.68 %
+Other                          1 Hr 10 Mins           ███░░░░░░░░░░░░░░░░░░░░░░   13.22 %
+Css                            26 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 %
 
 🔥 Editors:
-Antigravity Desktop            2 Hrs 34 Mins          █████████████░░░░░░░░░░░░   53.14 %
-Antigravity Ide                1 Hr 42 Mins           █████████░░░░░░░░░░░░░░░░   35.31 %
-Codex Vscode                   33 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   11.55 %
+Antigravity Desktop            5 Hrs 48 Mins          ████████████████░░░░░░░░░   65.22 %
+Antigravity Ide                2 Hrs 32 Mins          ███████░░░░░░░░░░░░░░░░░░   28.50 %
+Codex Vscode                   33 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 %
 
 🐱‍💻 Projects:
-Nims-Mela2K27Sponsorship       2 Hrs 45 Mins          ██████████████░░░░░░░░░░░   57.10 %
-Isms-Nasss                     41 Mins                ████░░░░░░░░░░░░░░░░░░░░░   14.33 %
-Cre                            37 Mins                ███░░░░░░░░░░░░░░░░░░░░░░   12.99 %
-Unknown Project                25 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.67 %
-Prepcorner                     20 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.91 %
+Isms-Nasss                     3 Hrs 58 Mins          ███████████░░░░░░░░░░░░░░   44.62 %
+Nims-Mela2K27Sponsorship       2 Hrs 45 Mins          ████████░░░░░░░░░░░░░░░░░   31.06 %
+Cre                            37 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 %
+Unknown Project                36 Mins                ██░░░░░░░░░░░░░░░░░░░░░░░   06.82 %
+Nasss-Website                  28 Mins                █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 %
 
 💻 Operating System:
-Windows                        4 Hrs 50 Mins          █████████████████████████   100.00 %
+Windows                        8 Hrs 53 Mins          █████████████████████████   100.00 %
 ```
 
 *I Mostly Code In Python** 
@@ -215,7 +215,7 @@ Jupyter Notebook               1 Repo                 ░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/i8o8i-Developer/i8o8i-Developer/main/./assets/bar_graph.png)
 
 
- Last Updated On 01/01/2027 18:31:57 UTC
+ Last Updated On 01/01/2027 18:39:42 UTC
 <!--END_SECTION:waka-->
 ---
 
